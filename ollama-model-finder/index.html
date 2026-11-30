@@ -65,7 +65,7 @@
 <link rel="stylesheet" href="/shared/css/shell.css?v=43">
 
 <!-- Tool-specific CSS -->
-<link rel="stylesheet" href="tool.css?v=43">
+<link rel="stylesheet" href="tool.css?v=44">
 
 <!-- Structured Data: BreadcrumbList -->
 <script type="application/ld+json">
@@ -240,12 +240,7 @@
   </div>
 
   <h2>Why Your Laptop's NPU Isn't Running Ollama (CPU vs GPU vs NPU)</h2>
-  <p>Bought an "AI PC" with a Ryzen AI or Intel Core Ultra NPU and wondering why Ollama still maxes out your GPU or CPU? Most local LLM runtimes (Ollama and LM Studio via <code>llama.cpp</code>) target CUDA, Vulkan, ROCm, or CPU AVX instructions rather than proprietary NPU SDKs. Learn how it works in our guides:</p>
-  <ul>
-    <li><a href="https://www.redrag.in/2026/07/AI-PC-Laptop-NPU-Ollama-LM-Studio.html">Your AI PC's NPU Is Barely Doing Anything: Why Ollama and LM Studio Still Run on Your GPU (2026)</a></li>
-    <li><a href="https://www.redrag.in/2026/11/how-to-check-if-my-pc-has-npu.html">Does My PC Have an NPU? How to Check in 2 Minutes (and What the Answer Means)</a></li>
-    <li><a href="https://www.redrag.in/2026/09/how-to-run-ai-on-laptop-without-gpu-in.html">How to Run AI on a Laptop Without a GPU in India (2026): A Real Setup Guide</a></li>
-  </ul>
+  <p>Bought an "AI PC" with a Ryzen AI or Intel Core Ultra NPU and wondering why Ollama still maxes out your GPU or CPU? Most local LLM runtimes (Ollama and LM Studio via <code>llama.cpp</code>) target CUDA, Vulkan, ROCm, or CPU AVX instructions rather than proprietary NPU SDKs. We explain it in depth in the Related Guides from REDRAG section below.</p>
 
   <h2>Best Budget Hardware Upgrades for Local AI in India</h2>
   <p>If your current PC cannot fit 7B–14B models cleanly in VRAM, two upgrades deliver the biggest jump per rupee in India (prices checked November 2026):</p>
@@ -253,11 +248,33 @@
     <li><strong>Upgrade 8 GB RAM to 16 GB dual-channel (₹4,200–₹5,500 approx., Nov 2026):</strong> Unlocks Hybrid GPU+RAM offloading and keeps Windows from choking CPU-only runs.</li>
     <li><strong>Used RTX 3060 12GB (₹22,000–₹28,000 used, Nov 2026):</strong> Thanks to its 12 GB VRAM buffer, it fits 12B–14B models that choke 8 GB cards. Avoid listings under ₹20,000 (common scam territory), verify fair rates on our <a href="https://tools.redrag.in/used-gpu-price-checker/">Used GPU Price Checker</a>, and check CPU pairing in our <a href="https://tools.redrag.in/pc-bottleneck-calculator/">PC Bottleneck Calculator</a>.</li>
   </ul>
-  <p>Read our full India buying breakdowns:</p>
-  <ul>
-    <li><a href="https://www.redrag.in/2026/07/used-RTX-3060-12GB-price-India.html">Used RTX 3060 12GB Price in India (November 2026): What to Actually Pay, and the Scams to Avoid</a></li>
-    <li><a href="https://www.redrag.in/2026/07/best-budget-ai-pc-build-india-2026.html">Best Budget AI PC Build 2026: 32GB VRAM Without Selling Your Kidney</a></li>
-  </ul>
+</section>
+
+<section class="rt-content-section">
+  <h2>Related Guides from REDRAG</h2>
+  <p>Deep dive into local AI, NPUs, and GPU buying with our detailed articles:</p>
+  <div class="rt-guides-grid">
+    <a href="https://www.redrag.in/2026/07/AI-PC-Laptop-NPU-Ollama-LM-Studio.html" class="rt-card rt-card--guide rt-card--hover">
+      <h4 style="font-size:17px;font-weight:var(--rt-weight-bold);margin-bottom:8px;color:var(--rt-text-primary);">🧠 Your AI PC's NPU Is Barely Doing Anything: Why Ollama and LM Studio Still Run on Your GPU (2026)</h4>
+      <p style="font-size:14px;color:var(--rt-text-secondary);line-height:1.6;">Why Ollama and LM Studio still run on your GPU instead of your PC's NPU.</p>
+    </a>
+    <a href="https://www.redrag.in/2026/11/how-to-check-if-my-pc-has-npu.html" class="rt-card rt-card--guide rt-card--hover">
+      <h4 style="font-size:17px;font-weight:var(--rt-weight-bold);margin-bottom:8px;color:var(--rt-text-primary);">🔍 Does My PC Have an NPU? How to Check in 2 Minutes (and What the Answer Means)</h4>
+      <p style="font-size:14px;color:var(--rt-text-secondary);line-height:1.6;">Check in 2 minutes whether your PC has an NPU, and what the answer means.</p>
+    </a>
+    <a href="https://www.redrag.in/2026/09/how-to-run-ai-on-laptop-without-gpu-in.html" class="rt-card rt-card--guide rt-card--hover">
+      <h4 style="font-size:17px;font-weight:var(--rt-weight-bold);margin-bottom:8px;color:var(--rt-text-primary);">💻 How to Run AI on a Laptop Without a GPU in India (2026): A Real Setup Guide</h4>
+      <p style="font-size:14px;color:var(--rt-text-secondary);line-height:1.6;">A real setup guide for running AI on a laptop without a GPU in India.</p>
+    </a>
+    <a href="https://www.redrag.in/2026/07/used-RTX-3060-12GB-price-India.html" class="rt-card rt-card--guide rt-card--hover">
+      <h4 style="font-size:17px;font-weight:var(--rt-weight-bold);margin-bottom:8px;color:var(--rt-text-primary);">💰 Used RTX 3060 12GB Price in India (November 2026): What to Actually Pay, and the Scams to Avoid</h4>
+      <p style="font-size:14px;color:var(--rt-text-secondary);line-height:1.6;">What to actually pay for a used RTX 3060 12GB in India, and the scams to avoid.</p>
+    </a>
+    <a href="https://www.redrag.in/2026/07/best-budget-ai-pc-build-india-2026.html" class="rt-card rt-card--guide rt-card--hover">
+      <h4 style="font-size:17px;font-weight:var(--rt-weight-bold);margin-bottom:8px;color:var(--rt-text-primary);">🔧 Best Budget AI PC Build 2026: 32GB VRAM Without Selling Your Kidney</h4>
+      <p style="font-size:14px;color:var(--rt-text-secondary);line-height:1.6;">A budget AI PC build with 32GB VRAM for 2026.</p>
+    </a>
+  </div>
 </section>
 
 <section class="rt-content-section">
