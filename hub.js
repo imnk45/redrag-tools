@@ -20,7 +20,7 @@
      CONFIGURATION
      ========================================== */
   const CONFIG = {
-    registryUrl: '/shared/data/tools-registry.json?v=44',
+    registryUrl: '/shared/data/tools-registry.json?v=45',
     maxTags: 3
   };
 

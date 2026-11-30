@@ -1,0 +1,289 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<!-- Preconnect to critical origins -->
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+<!-- Critical: Inline placeholder styles to prevent FOUC -->
+<style>
+#rt-header { min-height: 72px; }
+#rt-footer { min-height: 120px; }
+</style>
+
+<!-- Preload critical shared CSS -->
+<link rel="preload" href="/shared/css/core.css?v=40" as="style">
+<link rel="preload" href="/shared/css/components.css?v=45" as="style">
+<link rel="preload" href="/shared/css/shell.css?v=40" as="style">
+
+<!-- Title & Meta -->
+<title>Local AI &amp; Ollama Model Finder (2026) — Best LLMs for Your PC</title>
+<meta name="description" content="Find the exact local AI &amp; Ollama models (DeepSeek, Llama, Qwen, Gemma) for your RAM and GPU VRAM. Instant terminal commands, speed estimates &amp; India upgrade advice.">
+<meta name="keywords" content="ollama model finder, local ai model finder, which llm can i run on my pc, best ollama models for 8gb ram, best local ai models for rtx 4060, run local ai without gpu">
+<meta name="author" content="REDRAG">
+<meta name="robots" content="index, follow">
+<meta name="theme-color" content="#e63946">
+<meta name="msapplication-TileColor" content="#e63946">
+<meta name="color-scheme" content="dark">
+
+<!-- Canonical -->
+<link rel="canonical" href="https://tools.redrag.in/ollama-model-finder/">
+
+<!-- Open Graph -->
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://tools.redrag.in/ollama-model-finder/">
+<meta property="og:title" content="Local AI &amp; Ollama Model Finder (2026) — Best LLMs for Your PC">
+<meta property="og:description" content="Find the exact local AI &amp; Ollama models (DeepSeek, Llama, Qwen, Gemma) for your RAM and GPU VRAM. Instant terminal commands, speed estimates &amp; India upgrade advice.">
+<meta property="og:image" content="https://tools.redrag.in/assets/images/og-tools-hub.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:site_name" content="REDRAG Tools">
+<meta property="og:locale" content="en_US">
+<meta property="article:section" content="AI">
+
+<!-- Twitter Card -->
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:site" content="@redragblog">
+<meta name="twitter:url" content="https://tools.redrag.in/ollama-model-finder/">
+<meta name="twitter:title" content="Local AI &amp; Ollama Model Finder (2026) — Best LLMs for Your PC">
+<meta name="twitter:description" content="Find the exact local AI &amp; Ollama models (DeepSeek, Llama, Qwen, Gemma) for your RAM and GPU VRAM. Instant terminal commands, speed estimates &amp; India upgrade advice.">
+<meta name="twitter:image" content="https://tools.redrag.in/assets/images/og-tools-hub.jpg">
+
+<!-- Favicon -->
+<link rel="icon" type="image/png" href="https://www.redrag.in/favicon.ico">
+<link rel="apple-touch-icon" href="https://tools.redrag.in/assets/icons/apple-touch-icon.png">
+
+<!-- Font -->
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+
+<!-- Shared CSS -->
+<link rel="stylesheet" href="/shared/css/core.css?v=43">
+<link rel="stylesheet" href="/shared/css/components.css?v=45">
+<link rel="stylesheet" href="/shared/css/shell.css?v=43">
+
+<!-- Tool-specific CSS -->
+<link rel="stylesheet" href="tool.css?v=43">
+
+<!-- Structured Data: BreadcrumbList -->
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://www.redrag.in/"},{"@type":"ListItem","position":2,"name":"Tools","item":"https://tools.redrag.in/"},{"@type":"ListItem","position":3,"name":"Local AI & Ollama Model Finder","item":"https://tools.redrag.in/ollama-model-finder/"}]}
+</script>
+
+<!-- Structured Data: WebApplication -->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebApplication",
+  "name": "Local AI & Ollama Model Finder",
+  "url": "https://tools.redrag.in/ollama-model-finder/",
+  "operatingSystem": "Any",
+  "applicationCategory": "UtilityApplication",
+  "description": "Find the right local AI and Ollama models (DeepSeek, Llama, Qwen, Gemma, Phi) for your GPU VRAM and system RAM, complete with terminal commands and estimated speeds.",
+  "offers": {
+    "@type": "Offer",
+    "price": "0",
+    "priceCurrency": "INR"
+  }
+}
+</script>
+<base target="_blank">
+</head>
+<body>
+
+<!-- Skip to content -->
+<a href="#rt-main" class="rt-skip-link">Skip to main content</a>
+
+<!-- Header placeholder -->
+<div id="rt-header" data-active="tools"></div>
+
+<main id="rt-main" role="main" aria-label="Local AI & Ollama Model Finder">
+<div class="rt-container">
+
+<!-- Hero Section -->
+<section class="rt-hero" aria-label="Tool introduction">
+<div class="rt-hero__glow" aria-hidden="true"></div>
+<h1 class="rt-hero__title" fetchpriority="high">Local AI &amp; Ollama Model Finder:<br><span class="rt-highlight">Best LLMs for Your RAM &amp; VRAM</span></h1>
+<p class="rt-hero__desc">Pick your GPU VRAM, system RAM, task, and context window to see which DeepSeek, Qwen, Llama, Gemma, and Phi models actually fit — with one-click <code>ollama run</code> commands.</p>
+</section>
+
+<!-- Tool Interface (rt-tool-layout triggers related tools injection) -->
+<div class="rt-tool-layout" style="grid-template-columns: 1fr;">
+
+  <div class="rt-card">
+    <div class="storage-section-header">
+      <div class="storage-section-icon">🧠</div>
+      <h3 class="storage-section-title">Your PC Hardware &amp; Workload</h3>
+      <button type="button" class="rt-btn rt-btn--secondary" id="btn-reset" style="margin-left:auto; padding:6px 12px; font-size:var(--rt-text-xs);">🔄 Reset</button>
+    </div>
+
+    <div class="omf-form">
+      <div class="omf-2col">
+        <div class="omf-field">
+          <label class="omf-label" for="select-vram">Dedicated GPU VRAM</label>
+          <select id="select-vram" class="rt-input omf-select">
+            <option value="0">0 GB (No GPU / CPU + iGPU only)</option>
+            <option value="4">4 GB (GTX 1650, RTX 2050, RTX 3050 4GB)</option>
+            <option value="6">6 GB (RTX 3050 6GB, RTX 4050)</option>
+            <option value="8" selected>8 GB (RTX 3060 Ti, RTX 4060, RTX 5060, RX 7600)</option>
+            <option value="12">12 GB (RTX 3060 12GB, RTX 4070)</option>
+            <option value="16">16 GB+ (RTX 4060 Ti 16GB, RX 9060 XT 16GB, RTX 4080)</option>
+          </select>
+        </div>
+
+        <div class="omf-field">
+          <label class="omf-label" for="select-ram">System RAM</label>
+          <select id="select-ram" class="rt-input omf-select">
+            <option value="8">8 GB</option>
+            <option value="16" selected>16 GB</option>
+            <option value="32">32 GB</option>
+            <option value="64">64 GB+</option>
+          </select>
+        </div>
+
+        <div class="omf-field">
+          <label class="omf-label" for="select-task">Primary Use Case</label>
+          <select id="select-task" class="rt-input omf-select">
+            <option value="allrounder" selected>All-Rounder (Chat &amp; Writing)</option>
+            <option value="coding">Coding &amp; Debugging</option>
+            <option value="reasoning">Deep Reasoning &amp; Math</option>
+            <option value="fast">Ultra-Fast / Low Battery (Thin Laptops)</option>
+          </select>
+        </div>
+
+        <div class="omf-field">
+          <label class="omf-label" for="select-context">Context Length</label>
+          <select id="select-context" class="rt-input omf-select">
+            <option value="4k" selected>Standard 4K (default)</option>
+            <option value="long">Long 16K–32K (adds KV-cache overhead)</option>
+          </select>
+        </div>
+      </div>
+
+      <div class="omf-hw-bar" id="hw-summary">Calculating usable memory...</div>
+    </div>
+  </div>
+
+  <section aria-live="polite" style="margin-top: var(--rt-space-5);">
+    <div class="omf-results-head">
+      <h2>Recommended Ollama Models for Your PC</h2>
+      <span class="omf-results-note">All speeds are <strong>estimates</strong> — real tokens/sec depend on memory bandwidth, dual-channel RAM &amp; thermals.</span>
+    </div>
+
+    <div class="omf-cards" id="model-cards"></div>
+
+    <div class="omf-upgrade-box" id="upgrade-advice" hidden></div>
+  </section>
+
+</div>
+
+<!-- SEO Content Section -->
+<section class="rt-content-section" aria-labelledby="guide-title">
+  <h2 id="guide-title">How to Use This Ollama Model Finder (And Why VRAM Matters More Than CPU)</h2>
+
+  <p>Running open-weight LLMs like DeepSeek-R1, Qwen 2.5/3, Llama 3.1/3.2, and Gemma 2/3 locally is free and private, but picking the wrong model size is the fastest way to hit out-of-memory crashes or 2-token-per-second crawls. Every parameter weight has to be read from memory for <em>every single token</em> generated — which is why <strong>GPU VRAM capacity and bandwidth</strong> matter far more than how many CPU cores you have.</p>
+
+  <p>On a dedicated GPU (like an RTX 4060 with ~272 GB/s bandwidth), an 8B model runs smoothly at conversational speed. The moment a model spills out of VRAM into DDR4/DDR5 system RAM (~40–80 GB/s), speed drops sharply. And on a laptop with <strong>0 GB dedicated VRAM</strong>, Windows 11 typically uses 4–5 GB of RAM at idle, leaving roughly 55% of your total RAM usable for CPU-only inference.</p>
+
+  <div style="background:var(--rt-surface-variant); padding:var(--rt-space-5); border-radius:12px; margin:var(--rt-space-6) 0;">
+    <h3 style="margin-top:0;">Honesty Note on Speeds &amp; Memory Estimates</h3>
+    <p style="margin-bottom:0;">Every tokens-per-second figure in this tool is an <strong>estimate</strong> derived from public <code>llama.cpp</code> and Ollama bandwidth ranges — REDRAG has not benchmarked every laptop and desktop combination in a lab. Real-world speed varies with dual-channel vs. single-channel RAM, laptop power limits, thermal throttling, and background apps. We also reserve <strong>0.6 GB of VRAM</strong> for the Windows display compositor and calculate long-context (16K–32K) KV-cache overhead so you do not get misleading green checkmarks.</p>
+  </div>
+
+  <h2>Quick Reference Table — VRAM &amp; RAM by Model Size (Q4_K_M)</h2>
+  <p>Use this quick chart to match Ollama's default <code>Q4_K_M</code> model sizes against your hardware (or inspect exact layer/context math in our <a href="https://tools.redrag.in/vram-calculator/">VRAM Calculator</a>):</p>
+
+  <div class="omf-table-wrap">
+    <table class="omf-table">
+      <thead>
+        <tr>
+          <th>Model Class</th>
+          <th>Download Size</th>
+          <th>4K Context Memory</th>
+          <th>16K–32K Context Memory</th>
+          <th>Ideal Hardware</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td><strong>2B – 3.8B</strong> (Gemma 2, Llama 3.2, Phi-4 Mini)</td>
+          <td>1.6 – 2.5 GB</td>
+          <td>2.3 – 3.4 GB</td>
+          <td>3.1 – 4.4 GB</td>
+          <td>8 GB RAM (CPU-only) or 4 GB GPU</td>
+        </tr>
+        <tr>
+          <td><strong>7B – 9B</strong> (Qwen 2.5 Coder, DeepSeek-R1, Llama 3.1)</td>
+          <td>4.7 – 5.4 GB</td>
+          <td>5.8 – 6.8 GB</td>
+          <td>7.5 – 8.7 GB</td>
+          <td>8 GB VRAM (4K) or 12 GB VRAM (Long ctx)</td>
+        </tr>
+        <tr>
+          <td><strong>12B – 14B</strong> (Gemma 3, Qwen 2.5, DeepSeek-R1 14B)</td>
+          <td>8.2 – 9.0 GB</td>
+          <td>9.8 – 10.6 GB</td>
+          <td>12.1 – 13.0 GB</td>
+          <td>12 GB – 16 GB VRAM</td>
+        </tr>
+        <tr>
+          <td><strong>32B</strong> (Qwen 2.5 32B)</td>
+          <td>20.0 GB</td>
+          <td>22.5 GB</td>
+          <td>26.3 GB</td>
+          <td>24 GB+ VRAM or 64 GB+ RAM</td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+
+  <h2>Why Your Laptop's NPU Isn't Running Ollama (CPU vs GPU vs NPU)</h2>
+  <p>Bought an "AI PC" with a Ryzen AI or Intel Core Ultra NPU and wondering why Ollama still maxes out your GPU or CPU? Most local LLM runtimes (Ollama and LM Studio via <code>llama.cpp</code>) target CUDA, Vulkan, ROCm, or CPU AVX instructions rather than proprietary NPU SDKs. Learn how it works in our guides:</p>
+  <ul>
+    <li><a href="https://www.redrag.in/2026/07/AI-PC-Laptop-NPU-Ollama-LM-Studio.html">Your AI PC's NPU Is Barely Doing Anything: Why Ollama and LM Studio Still Run on Your GPU (2026)</a></li>
+    <li><a href="https://www.redrag.in/2026/11/how-to-check-if-my-pc-has-npu.html">Does My PC Have an NPU? How to Check in 2 Minutes (and What the Answer Means)</a></li>
+    <li><a href="https://www.redrag.in/2026/09/how-to-run-ai-on-laptop-without-gpu-in.html">How to Run AI on a Laptop Without a GPU in India (2026): A Real Setup Guide</a></li>
+  </ul>
+
+  <h2>Best Budget Hardware Upgrades for Local AI in India</h2>
+  <p>If your current PC cannot fit 7B–14B models cleanly in VRAM, two upgrades deliver the biggest jump per rupee in India (prices checked November 2026):</p>
+  <ul>
+    <li><strong>Upgrade 8 GB RAM to 16 GB dual-channel (₹4,200–₹5,500 approx., Nov 2026):</strong> Unlocks Hybrid GPU+RAM offloading and keeps Windows from choking CPU-only runs.</li>
+    <li><strong>Used RTX 3060 12GB (₹22,000–₹28,000 used, Nov 2026):</strong> Thanks to its 12 GB VRAM buffer, it fits 12B–14B models that choke 8 GB cards. Avoid listings under ₹20,000 (common scam territory), verify fair rates on our <a href="https://tools.redrag.in/used-gpu-price-checker/">Used GPU Price Checker</a>, and check CPU pairing in our <a href="https://tools.redrag.in/pc-bottleneck-calculator/">PC Bottleneck Calculator</a>.</li>
+  </ul>
+  <p>Read our full India buying breakdowns:</p>
+  <ul>
+    <li><a href="https://www.redrag.in/2026/07/used-RTX-3060-12GB-price-India.html">Used RTX 3060 12GB Price in India (November 2026): What to Actually Pay, and the Scams to Avoid</a></li>
+    <li><a href="https://www.redrag.in/2026/07/best-budget-ai-pc-build-india-2026.html">Best Budget AI PC Build 2026: 32GB VRAM Without Selling Your Kidney</a></li>
+  </ul>
+</section>
+
+<section class="rt-content-section">
+  <h2>Frequently Asked Questions</h2>
+  <div id="faq-container"></div>
+</section>
+
+<section class="rt-content-section">
+  <h2>About This Tool</h2>
+  <p>The <strong>REDRAG Local AI &amp; Ollama Model Finder</strong> runs 100% in your browser using verified tags and download sizes from the live Ollama library (November 2026). No external API calls, no signups, and conservative memory math built for real Windows PCs and Indian hardware budgets.</p>
+  <p>Want a new Ollama model added? <a href="https://www.redrag.in/p/contact-us.html">Contact us</a> and we'll verify and add it.</p>
+</section>
+
+<!-- End Container -->
+</div>
+</main>
+
+<!-- Footer placeholder -->
+<div id="rt-footer"></div>
+
+<!-- Shared JavaScript -->
+<script src="/shared/js/core.js?v=44"></script>
+<script src="/shared/js/components.js?v=40"></script>
+<!-- Tool-specific script -->
+<script src="tool.js?v=40"></script>
+
+<!-- Dummy body tag to prevent Livereload injection issues -->
+</body>
+</html>
