@@ -25,77 +25,77 @@
         and set "verified": true ONLY after checking real
         listings (TechEnclave sales threads, OLX, refurb
         stores). Never guess a price.
-     Verified sources for Nov 2026 data: TechEnclave
+     Verified sources for Dec 2026 data: TechEnclave
      market price-guide threads, OLX/ Facebook Marketplace
      classifieds, Indian refurb store listings.
      ===================================================== */
   const GPU_DATA = {
-    lastUpdated: '6 November 2026',
-    nextUpdate: '6 December 2026',
+    lastUpdated: '6 December 2026',
+    nextUpdate: '6 January 2027',
 
     cards: [
-      /* ---------- VERIFIED — bands checked Nov 2026 ---------- */
+      /* ---------- VERIFIED — bands checked Dec 2026 ---------- */
       {
         id: 'rtx-3060-12gb',
         name: 'RTX 3060 12GB',
         brand: 'NVIDIA',
         verified: true,
         tiers: {
-          entry:   { min: 22000, max: 24000 }, // Galax/Colorful/Inno3D; mining & bulk units sell ₹20,000–21,000
-          mid:     { min: 24000, max: 26000 }, // Zotac Twin Fan, MSI Ventus, Gigabyte Eagle
-          premium: { min: 26000, max: 28000 }  // ASUS TUF/Strix, MSI Gaming X, AORUS, triple-fan
+          entry: { min: 24000, max: 26000 }, // Galax/Colorful/Inno3D
+          mid: { min: 26000, max: 28000 }, // Zotac Twin Fan, MSI Ventus, Gigabyte Eagle
+          premium: { min: 28000, max: 30000 }  // ASUS TUF/Strix, MSI Gaming X, AORUS, triple-fan
         },
-        scamLine: 20000,
-        specialNote: 'Mining or bulk-quantity units: expect ₹20,000–21,000 and test thermals carefully.'
+        scamLine: 19000,
+        specialNote: 'Prices rose about ₹2,000 in the December 2026 check — a confirmed TechEnclave sale closed at ₹25,000 in late November 2026.'
       },
       {
         id: 'rtx-3060-ti-8gb',
         name: 'RTX 3060 Ti 8GB',
         brand: 'NVIDIA',
         verified: true,
-        // Market-observed band ₹19,000–25,500 (Nov 2026). The Ti currently sells at or BELOW
+        // Market-observed band ₹20,000–26,000 (Dec 2026). The Ti currently sells at or BELOW
         // the 3060 12GB: faster card, but AI buyers want the 12GB VRAM.
         tiers: {
-          entry:   { min: 19000, max: 21000 },
-          mid:     { min: 21000, max: 23500 },
-          premium: { min: 23500, max: 25500 }
+          entry: { min: 20000, max: 22000 },
+          mid: { min: 22000, max: 24000 },
+          premium: { min: 24000, max: 26000 }
         },
-        scamLine: 17000,
-        specialNote: 'Value alert: for pure gaming, a 3060 Ti under ₹22,000 beats a 3060 12GB at ₹26,000.'
+        scamLine: 16000,
+        specialNote: 'Value alert: for pure gaming, a 3060 Ti under ₹22,000 beats a 3060 12GB at ₹28,000.'
       },
       {
         id: 'rtx-3090-24gb',
         name: 'RTX 3090 24GB',
         brand: 'NVIDIA',
         verified: true,
-        // CONTESTED MARKET (Nov 2026): sellers ask ₹1,00,000–1,20,000; experienced buyers
-        // call ₹60,000–80,000 fair. Bands below reflect both ends of that argument.
+        // CONTESTED MARKET (Dec 2026): sellers ask up to ₹1,20,000; the verified fair band
+        // is ₹65,000–85,000 (December 2026 re-verification).
         tiers: {
-          entry:   { min: 60000, max: 75000 },  // experienced-buyer fair band
-          mid:     { min: 75000, max: 90000 },  // upper fair / low seller-ask
-          premium: { min: 90000, max: 100000 }  // strong seller-ask territory
+          entry: { min: 65000, max: 75000 },  // verified fair band — lower half
+          mid: { min: 75000, max: 85000 },  // verified fair band — upper half
+          premium: { min: 85000, max: 95000 }  // premium models, store-anchored
         },
-        scamLine: 60000, // listings below this are almost always fake
+        scamLine: 52000, // listings below this are almost always fake
         specialNote: 'The most argued-about card in India right now. Warranty is rare — check thermals and repaste history carefully.'
       },
 
-      /* ---------- VERIFIED — bands from the Nov 2026 verified data sheet (6 Nov 2026).
+      /* ---------- VERIFIED — bands from the Dec 2026 verified data sheet (6 Dec 2026).
          Single-band cards: sources did not support a tier split, so all three tiers
          carry the same band — deliberate, not a copy error. ---------- */
       { id: 'gtx-1660-super', name: 'GTX 1660 Super', brand: 'NVIDIA', verified: true,
-        tiers: { entry: { min: 11500, max: 14000 }, mid: { min: 11500, max: 14000 }, premium: { min: 11500, max: 14000 } },
-        scamLine: 9000 },
-      { id: 'rtx-2060', name: 'RTX 2060', brand: 'NVIDIA', verified: true,
         tiers: { entry: { min: 12500, max: 14500 }, mid: { min: 12500, max: 14500 }, premium: { min: 12500, max: 14500 } },
         scamLine: 10000 },
+      { id: 'rtx-2060', name: 'RTX 2060', brand: 'NVIDIA', verified: true,
+        tiers: { entry: { min: 13000, max: 15000 }, mid: { min: 13000, max: 15000 }, premium: { min: 13000, max: 15000 } },
+        scamLine: 10500 },
       { id: 'rtx-2060-super', name: 'RTX 2060 Super', brand: 'NVIDIA', verified: true,
-        tiers: { entry: { min: 14000, max: 16000 }, mid: { min: 14000, max: 16000 }, premium: { min: 14000, max: 16000 } },
-        scamLine: 11000 },
+        tiers: { entry: { min: 15000, max: 18000 }, mid: { min: 15000, max: 18000 }, premium: { min: 15000, max: 18000 } },
+        scamLine: 12000 },
       { id: 'rtx-2070-super', name: 'RTX 2070 Super', brand: 'NVIDIA', verified: true,
         tiers: { entry: { min: 16000, max: 18000 }, mid: { min: 16000, max: 18000 }, premium: { min: 19000, max: 21000 } },
         scamLine: 12500,
         specialNote: 'Premium-model band (ROG Strix class) rests on limited listings — treat it as indicative.' },
-      { id: 'rtx-3060-8gb', name: 'RTX 3060 8GB', brand: 'NVIDIA', verified: true, // PROVISIONAL band — single store anchor; re-verify FIRST in December
+      { id: 'rtx-3060-8gb', name: 'RTX 3060 8GB', brand: 'NVIDIA', verified: true, // PROVISIONAL band — single store anchor; re-verify FIRST in January
         tiers: { entry: { min: 15000, max: 17500 }, mid: { min: 15000, max: 17500 }, premium: { min: 15000, max: 17500 } },
         scamLine: 12000,
         specialNote: 'Warning: the 8GB card is ~15% slower than the 12GB and is often listed as just "RTX 3060". Confirm the VRAM before paying — never price it off the 12GB band.' },
@@ -107,31 +107,31 @@
         scamLine: 19000,
         specialNote: 'Quoted ₹28,000+ for a 3070 Ti? Cross-shop a used RTX 3080 10GB first — their price bands overlap.' },
       { id: 'rtx-3080-10gb', name: 'RTX 3080 10GB', brand: 'NVIDIA', verified: true,
-        tiers: { entry: { min: 30000, max: 33000 }, mid: { min: 32000, max: 35000 }, premium: { min: 36000, max: 40000 } },
-        scamLine: 24000 },
+        tiers: { entry: { min: 32000, max: 35000 }, mid: { min: 34000, max: 37000 }, premium: { min: 38000, max: 44000 } },
+        scamLine: 25500 },
       { id: 'rx-6600', name: 'RX 6600', brand: 'AMD', verified: true,
         tiers: { entry: { min: 14000, max: 16500 }, mid: { min: 14000, max: 16500 }, premium: { min: 14000, max: 16500 } },
         scamLine: 11000 },
       { id: 'rx-6600-xt', name: 'RX 6600 XT', brand: 'AMD', verified: true,
-        tiers: { entry: { min: 16000, max: 19000 }, mid: { min: 16000, max: 19000 }, premium: { min: 19000, max: 20000 } },
-        scamLine: 12500 },
+        tiers: { entry: { min: 15000, max: 19000 }, mid: { min: 15000, max: 19000 }, premium: { min: 19000, max: 20000 } },
+        scamLine: 12000 },
       { id: 'rx-6700-xt', name: 'RX 6700 XT', brand: 'AMD', verified: true,
         tiers: { entry: { min: 21000, max: 24000 }, mid: { min: 21000, max: 25000 }, premium: { min: 25000, max: 27000 } },
         scamLine: 16500 },
       { id: 'rtx-4060', name: 'RTX 4060', brand: 'NVIDIA', verified: true,
-        tiers: { entry: { min: 23000, max: 27000 }, mid: { min: 23000, max: 27000 }, premium: { min: 23000, max: 27000 } },
-        scamLine: 18000 },
+        tiers: { entry: { min: 25000, max: 29000 }, mid: { min: 25000, max: 29000 }, premium: { min: 25000, max: 29000 } },
+        scamLine: 20000 },
       { id: 'rtx-4060-ti-8gb', name: 'RTX 4060 Ti 8GB', brand: 'NVIDIA', verified: true, // TENTATIVE band — single source; re-verify FIRST in December
-        tiers: { entry: { min: 27000, max: 31000 }, mid: { min: 27000, max: 31000 }, premium: { min: 27000, max: 31000 } },
-        scamLine: 21500,
+        tiers: { entry: { min: 24000, max: 28000 }, mid: { min: 24000, max: 28000 }, premium: { min: 24000, max: 28000 } },
+        scamLine: 19000,
         specialNote: 'Early band from limited listings — this card is re-verified first in our December update.' },
       { id: 'rtx-4060-ti-16gb', name: 'RTX 4060 Ti 16GB', brand: 'NVIDIA', verified: true,
-        tiers: { entry: { min: 35000, max: 38000 }, mid: { min: 35000, max: 38000 }, premium: { min: 35000, max: 38000 } },
-        scamLine: 28000, // ~20% below the entry band, per the spec formula
+        tiers: { entry: { min: 33000, max: 37000 }, mid: { min: 33000, max: 37000 }, premium: { min: 33000, max: 37000 } },
+        scamLine: 26500, // ~20% below the entry band, per the spec formula
         specialNote: 'The 16GB version trades ~₹8,000 above the 8GB — always confirm which one a listing actually is.' },
       { id: 'rtx-4070', name: 'RTX 4070', brand: 'NVIDIA', verified: true,
-        tiers: { entry: { min: 38000, max: 40000 }, mid: { min: 40000, max: 43000 }, premium: { min: 43000, max: 46000 } },
-        scamLine: 30000 }
+        tiers: { entry: { min: 42000, max: 45000 }, mid: { min: 45000, max: 48000 }, premium: { min: 48000, max: 50000 } },
+        scamLine: 33500 }
     ]
   };
 
