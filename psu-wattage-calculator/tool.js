@@ -131,6 +131,7 @@
     // Results
     els.resultMin = dom.$('#result-min');
     els.resultRec = dom.$('#result-rec');
+    els.resultRecTier = dom.$('#result-rec-tier');
     els.resultFuture = dom.$('#result-future');
     els.breakdownBar = dom.$('#breakdown-bar');
     els.breakdownLegend = dom.$('#breakdown-legend');
@@ -355,6 +356,7 @@
     // Update result tiers
     els.resultMin.textContent = calc.minWatt + 'W';
     els.resultRec.textContent = calc.recWatt + 'W';
+    if (els.resultRecTier) els.resultRecTier.textContent = calc.recWatt + 'W';
     els.resultFuture.textContent = calc.futureWatt + 'W';
 
     // Breakdown bar

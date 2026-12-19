@@ -22,7 +22,7 @@
   const CONFIG = {
     storage: {
       '500GB': { advertised: 500, pc: 465, ps5: 390, xbox: 402 },
-      '1TB':   { advertised: 1024, pc: 931, ps5: 667, xbox: 802 },
+      '1TB':   { advertised: 1024, pc: 931, ps5: 842, xbox: 802 },
       '2TB':   { advertised: 2048, pc: 1863, ps5: 1334, xbox: 1604 },
       '4TB':   { advertised: 4096, pc: 3725, ps5: 2668, xbox: 3208 }
     },
@@ -564,7 +564,7 @@
     const items = [
       {
         question: 'How many games can fit on a 1TB SSD?',
-        answer: '<p>A 1TB SSD has approximately <strong>931GB usable on PC</strong>, <strong>667GB on PS5</strong>, and <strong>802GB on Xbox Series X</strong>. Depending on game sizes:</p>' +
+        answer: '<p>A 1TB SSD has approximately <strong>931GB usable on PC</strong>, <strong>~842GB on PS5 Slim</strong>, and <strong>802GB on Xbox Series X</strong>. Depending on game sizes:</p>' +
           '<ul><li><strong>AAA games (100GB each):</strong> 6-9 games on PC, 6 on PS5, 8 on Xbox</li>' +
           '<li><strong>Medium games (50GB each):</strong> 11-18 games on PC, 13 on PS5, 16 on Xbox</li>' +
           '<li><strong>Indie games (10GB each):</strong> 90+ games on PC, 66 on PS5, 80 on Xbox</li></ul>' +
@@ -583,7 +583,7 @@
       },
       {
         question: 'How much space does PS5 reserve for the OS?',
-        answer: '<p>PS5 reserves approximately <strong>158GB</strong> from a 1TB SSD for the operating system, system updates, and cache. This leaves about <strong>667GB</strong> for games, apps, and media. The PS5 Slim with 1TB has the same limitation.</p>'
+        answer: '<p>PS5 reserves approximately <strong>158GB</strong> from a 1TB SSD for the operating system, system updates, and cache. This leaves about <strong>842GB</strong> for games, apps, and media on the 1TB PS5 Slim. (The original 825GB PS5 leaves about 667GB usable.)</p>'
       },
       {
         question: 'What is the largest game by install size in 2026?',

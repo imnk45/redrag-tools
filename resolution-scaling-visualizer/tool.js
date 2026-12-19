@@ -29,10 +29,10 @@
         {id: "dlss-ultra", name: "Ultra Performance (33%)", scale_factor: 0.3333, perf_mult: 2.8, quality_score: 75}
       ]},
       {id: "fsr", name: "AMD FSR", modes: [
-        {id: "fsr-quality", name: "Quality (77%)", scale_factor: 0.7692, perf_mult: 1.3, quality_score: 92},
-        {id: "fsr-balanced", name: "Balanced (67%)", scale_factor: 0.6667, perf_mult: 1.5, quality_score: 88},
-        {id: "fsr-performance", name: "Performance (59%)", scale_factor: 0.5882, perf_mult: 1.7, quality_score: 82},
-        {id: "fsr-ultra", name: "Ultra Performance (50%)", scale_factor: 0.5, perf_mult: 2.0, quality_score: 72}
+        {id: "fsr-quality", name: "Quality (67%)", scale_factor: 0.6667, perf_mult: 1.4, quality_score: 92},
+        {id: "fsr-balanced", name: "Balanced (59%)", scale_factor: 0.5882, perf_mult: 1.6, quality_score: 88},
+        {id: "fsr-performance", name: "Performance (50%)", scale_factor: 0.5, perf_mult: 1.9, quality_score: 82},
+        {id: "fsr-ultra", name: "Ultra Performance (33%)", scale_factor: 0.3333, perf_mult: 2.8, quality_score: 72}
       ]},
       {id: "xess", name: "Intel XeSS", modes: [
         {id: "xess-quality", name: "Quality (67%)", scale_factor: 0.6667, perf_mult: 1.35, quality_score: 93},
